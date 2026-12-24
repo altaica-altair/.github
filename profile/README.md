@@ -5,9 +5,6 @@
     alt="ALTAIR - Cloud Native Framework Ecosystem"
     width="250"
   />
-
-  # ALTAIR
-
   ### The Open-Source Foundation of ALTAICA
 
   **Build Smart. Stay Cloud Native. Scale Without Limits.**
